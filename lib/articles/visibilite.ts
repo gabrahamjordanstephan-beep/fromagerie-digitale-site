@@ -170,61 +170,88 @@ export const ficheGoogle: BlogPost = {
 
 export const geoIA: BlogPost = {
   slug: 'referencement-ia-chatgpt-fromagerie',
-  title: 'ChatGPT, Gemini, Perplexity : comment faire recommander sa fromagerie par les IA',
-  metaTitle: 'Être recommandé par ChatGPT : le guide pour fromagers',
+  title: 'ChatGPT, Gemini, Perplexity : comment faire recommander sa fromagerie par les IA',
+  metaTitle: 'Être recommandé par ChatGPT : le guide pour fromagers',
   excerpt:
-    'De plus en plus de clients demandent à une IA « où acheter du bon fromage près de chez moi ». Voici comment donner aux IA les bonnes informations sur votre fromagerie.',
+    'De plus en plus de clients demandent à une IA « où acheter du bon fromage près de chez moi ». Voici comment donner aux IA les bonnes informations sur votre fromagerie, avec les mises à jour de décembre 2026.',
   category: 'Intelligence artificielle',
   date: '2026-11-11',
+  updated: '2026-12-09',
   author: AUTHORS.abraham,
   image: '/images/blog/ill-chatgpt.webp',
   imageAlt: 'Illustration d’un téléphone affichant une recherche, à côté d’une part de fromage',
   service: 'visibilite-geo-ia',
-  keywords: ['GEO fromagerie', 'référencement ChatGPT', 'être cité par ChatGPT', 'visibilité IA commerce local'],
+  keywords: ['GEO fromagerie', 'référencement ChatGPT', 'être cité par ChatGPT', 'visibilité IA commerce local', 'visibilité IA fromagerie', 'ChatGPT fromagerie'],
   summary: [
-    'Les assistants IA recommandent des commerces à partir d’informations publiques : fiches d’établissement, sites, avis et articles qui les citent.',
-    'Pour être recommandé : des informations claires et identiques partout, une page qui répond aux questions de vos clients, et des mentions dans des sources locales fiables.',
-    'Le GEO ne remplace pas le référencement local : il s’appuie dessus.',
+    'Les assistants IA recommandent des commerces à partir d’informations publiques : fiches d’établissement, sites, avis et articles qui les citent.',
+    'Pour être recommandé : des informations claires et identiques partout, une page qui répond aux questions de vos clients, et des mentions dans des sources locales fiables.',
+    'En décembre 2026, Google AI Overviews s’affichent sur les requêtes locales en France : ce que vous publiez sur votre site influence directement ces résumés automatiques.',
   ],
   content: `
-<p>« Quelle est la meilleure fromagerie du 17e arrondissement ? » Cette question, vos clients la posent désormais aussi à ChatGPT, à Gemini ou à Perplexity, et plus seulement à Google. On appelle <strong>GEO</strong> (pour Generative Engine Optimization) l’ensemble des actions qui aident votre commerce à apparaître dans ces réponses.</p>
+<p>« Quelle est la meilleure fromagerie du 17e arrondissement ? » Cette question, vos clients la posent désormais aussi à ChatGPT, à Gemini ou à Perplexity, et plus seulement à Google. On appelle <strong>GEO</strong> (pour Generative Engine Optimization) l’ensemble des actions qui aident votre commerce à apparaître dans ces réponses. <em>Article mis à jour en décembre 2026 avec les nouvelles données sur Google AI Overviews et Perplexity local.</em></p>
 
-<h2>Comment une IA choisit-elle les fromageries qu’elle recommande ?</h2>
-<p>Les assistants qui font des recherches sur le web s’appuient sur ce qu’ils trouvent : fiches d’établissement, sites des commerces, avis, articles de presse locale, guides et annuaires. Ils privilégient les informations <strong>claires, cohérentes et confirmées par plusieurs sources</strong>. Une fromagerie dont le nom, l’adresse et les spécialités sont décrits de la même façon partout a plus de chances d’être citée.</p>
+<h2>Comment une IA choisit-elle les fromageries qu’elle recommande ?</h2>
+<p>Les assistants qui font des recherches sur le web s’appuient sur ce qu’ils trouvent : fiches d’établissement, sites des commerces, avis, articles de presse locale, guides et annuaires. Ils privilégient les informations <strong>claires, cohérentes et confirmées par plusieurs sources</strong>. Une fromagerie dont le nom, l’adresse et les spécialités sont décrits de la même façon partout a plus de chances d’être citée.</p>
 
-<h2>Que mettre sur son site pour être compris par les IA ?</h2>
+<h2>Que mettre sur son site pour être compris par les IA ?</h2>
 <ul>
-  <li><strong>Une description factuelle de votre fromagerie</strong> : ville, quartier, spécialités, lait cru, affinage maison, producteurs, horaires.</li>
-  <li><strong>Des réponses directes aux questions courantes</strong> : « Faites-vous des plateaux ? », « Peut-on commander pour le week end ? », « Avez-vous des fromages sans lactose ? ». Une page de questions fréquentes est idéale.</li>
+  <li><strong>Une description factuelle de votre fromagerie</strong> : ville, quartier, spécialités, lait cru, affinage maison, producteurs, horaires.</li>
+  <li><strong>Des réponses directes aux questions courantes</strong> : « Faites-vous des plateaux ? », « Peut-on commander pour le week-end ? », « Avez-vous des fromages sans lactose ? ». Une page de questions fréquentes est idéale.</li>
   <li><strong>Des données structurées</strong> sur votre site, qui indiquent noir sur blanc aux moteurs votre type de commerce, votre adresse et vos horaires.</li>
   <li><strong>Des textes à vous</strong>, écrits avec vos mots. Les contenus génériques copiés d’un site à l’autre n’apportent rien et ne vous distinguent pas.</li>
 </ul>
 
-<h2>Pourquoi les sources externes comptent autant ?</h2>
-<p>Une IA fait davantage confiance à ce que d’autres disent de vous qu’à ce que vous dites de vous. Un article dans le journal local, une mention par l’office de tourisme, un marché ou une association de producteurs, des avis détaillés : ce sont ces sources qui rendent une recommandation crédible. Pensez à les entretenir comme vous entretenez votre réseau de producteurs.</p>
+<h2>Pourquoi les sources externes comptent autant ?</h2>
+<p>Une IA fait davantage confiance à ce que d’autres disent de vous qu’à ce que vous dites de vous. Un article dans le journal local, une mention par l’office de tourisme, un marché ou une association de producteurs, des avis détaillés : ce sont ces sources qui rendent une recommandation crédible. Pensez à les entretenir comme vous entretenez votre réseau de producteurs.</p>
 
-<h2>Comment savoir si ChatGPT cite votre fromagerie ?</h2>
-<p>Testez vous-même, régulièrement, avec plusieurs formulations : « fromagerie à [votre ville] », « où acheter du comté affiné à [quartier] », « meilleur fromager pour un plateau de fêtes à [ville] ». Notez si vous apparaissez, et quelles sources l’IA cite. Ces sources vous disent où vous devez être présent.</p>
+<h2>Google AI Overviews : ce que ça change pour votre fromagerie</h2>
+<p>Depuis fin 2026, Google déploie ses résumés génératifs (AI Overviews) sur de nombreuses requêtes en France, y compris les requêtes locales. Quand quelqu’un tape « meilleure fromagerie Lyon », Google peut afficher un résumé automatiqué en haut de page, avant les fiches et les sites. Ce résumé s’appuie sur :</p>
+<ul>
+  <li>Les informations de votre fiche Google : description, catégorie, avis, questions-réponses.</li>
+  <li>Les pages de votre site qui répondent à des questions précises (pages de type FAQ, pages détaillées sur vos fromages ou producteurs).</li>
+  <li>Les articles de blog et les contenus locaux qui vous mentionnent avec des détails factuels.</li>
+</ul>
+<p>Un fromager qui a publié une page « Nos producteurs » avec les noms des fermes, les régions et les modes d’affinage a plus de chances d’être extrait dans un AI Overview qu’un autre dont le site dit seulement « fromages de qualité ». La spécificité factuelle est le principal signal.</p>
 
-<h2>Le GEO remplace-t-il le référencement local ?</h2>
-<p>Non, il s’appuie dessus. Une <a href="/blog/fiche-google-fromagerie-7-reglages">fiche Google soignée</a>, des <a href="/blog/avis-google-fromagerie-obtenir-repondre">avis réguliers</a> et un <a href="/blog/seo-local-fromagerie">bon référencement local</a> restent la base. Le GEO ajoute une couche : des contenus qui répondent clairement aux questions et une présence dans les sources que les IA consultent.</p>
+<h2>Perplexity et ChatGPT en mode recherche web : ce qu’ils indexent en 2026</h2>
+<p>Perplexity est devenu un moteur significatif pour les recherches locales premium. Ses utilisateurs sont souvent des CSP+ à la recherche de commerces artisanaux : exactement la clientèle d’une fromagerie de qualité. Perplexity indexe en temps réel : vos dernières publications, vos réponses aux avis, vos posts sur les réseaux. Un profil soigné et actif y est mieux représenté qu’un site figuré mais non mis à jour.</p>
+<p>ChatGPT avec navigation web fonctionne différemment : il synthétise des pages web récentes. Pour une fromagerie, cela signifie que des articles de blog datés du mois précédent (arrivages de saison, actualités), des avis récents et une fiche Google tenue à jour sont les meilleures portes d’entrée. L’ancien contenu compte moins que le contenu récent.</p>
+
+<h2>Comment savoir si ChatGPT cite votre fromagerie ?</h2>
+<p>Testez vous-même, régulièrement, avec plusieurs formulations : « fromagerie à [votre ville] », « où acheter du comté affiné à [quartier] », « meilleur fromager pour un plateau de fêtes à [ville] ». Notez si vous apparaissez, et quelles sources l’IA cite. Ces sources vous disent où vous devez être présent.</p>
+
+<h2>L’audit GEO en cinq minutes : testez votre visibilité maintenant</h2>
+<p>Faites ce test simple chaque trimestre :</p>
+<ol>
+  <li>Ouvrez ChatGPT, Perplexity et Google en navigation privée.</li>
+  <li>Tapez « fromagerie [votre ville] » puis « où acheter du fromage artisanal à [votre quartier] ».</li>
+  <li>Notez : êtes-vous cité ? Si oui, quelle source a permis la citation (votre site, un avis, un article) ?</li>
+  <li>Si vous n’êtes pas cité, notez quel concurrent l’est et quelles informations sur lui l’IA relève.</li>
+</ol>
+<p>Ce diagnostic prend cinq minutes et vous dit précisément où concentrer votre énergie : compléter la fiche Google, écrire une page producteurs, répondre aux avis anciens sans réponse.</p>
+
+<h2>Le GEO remplace-t-il le référencement local ?</h2>
+<p>Non, il s’appuie dessus. Une <a href="/blog/fiche-google-fromagerie-7-reglages">fiche Google soignée</a>, des <a href="/blog/avis-google-fromagerie-obtenir-repondre">avis réguliers</a> et un <a href="/blog/seo-local-fromagerie">bon référencement local</a> restent la base. Le GEO ajoute une couche : des contenus qui répondent clairement aux questions et une présence dans les sources que les IA consultent.</p>
 `,
   faq: [
     {
-      q: 'Peut-on payer pour apparaître dans les réponses de ChatGPT ?',
+      q: 'Peut-on payer pour apparaître dans les réponses de ChatGPT ?',
       a: 'Non, pas dans les réponses classiques. La visibilité dans les assistants IA dépend des informations publiques disponibles sur votre commerce et de leur fiabilité.',
     },
     {
-      q: 'Qu’est-ce que le GEO ?',
+      q: 'Qu’est-ce que le GEO ?',
       a: 'Le GEO, pour Generative Engine Optimization, regroupe les actions qui aident un site ou un commerce à être compris et cité par les moteurs de réponse IA comme ChatGPT, Gemini ou Perplexity.',
     },
     {
-      q: 'Combien de temps pour être cité par une IA ?',
+      q: 'Combien de temps pour être cité par une IA ?',
       a: 'C’est variable et rien n’est garanti. Les IA mettent à jour leurs sources à des rythmes différents. Des informations cohérentes et des mentions locales fiables augmentent vos chances avec le temps.',
+    },
+    {
+      q: 'Google AI Overviews affecte-t-il mon nombre de visites ?',
+      a: 'Potentiellement oui : si Google répond directement dans la page, certains utilisateurs n’iront pas plus loin. Mais être cité dans le résumé avec un lien reste un signal de confiance fort, et les recherches locales avec intention de visite continuent de générer des clics et des appels.',
     },
   ],
 }
-
 export const avisGoogle: BlogPost = {
   slug: 'avis-google-fromagerie-obtenir-repondre',
   title: 'Avis Google : comment en obtenir plus et y répondre vite, avec l’aide de l’IA',
